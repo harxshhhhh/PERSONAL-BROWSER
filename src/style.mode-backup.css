@@ -1,0 +1,181 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #0b1020;
+    color: #ffffff;
+    overflow: hidden;
+}
+
+.browser-header {
+    height: 112px;
+    background: #11182a;
+    border-bottom: 1px solid #29334b;
+}
+
+.topbar {
+    height: 56px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 7px 16px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 15px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.logo {
+    width: 35px;
+    height: 35px;
+    display: grid;
+    place-items: center;
+    border-radius: 11px;
+    background: linear-gradient(135deg, #a78bfa, #5b43d6);
+    font-size: 21px;
+}
+
+.tab-strip {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    gap: 6px;
+    overflow-x: auto;
+    height: 100%;
+}
+
+.tab {
+    height: 38px;
+    min-width: 110px;
+    max-width: 210px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 10px;
+    border-radius: 9px;
+    background: #1a2439;
+    color: #aab5cc;
+    cursor: pointer;
+    font-size: 12px;
+    flex: 1;
+}
+
+.tab.active {
+    background: #30375a;
+    color: white;
+    border-bottom: 2px solid #9b83ff;
+}
+
+.tab-title {
+    flex: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.close-tab {
+    border: none;
+    background: transparent;
+    color: #aab5cc;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.close-tab:hover {
+    color: #ffffff;
+}
+
+button {
+    border: none;
+    background: #202b43;
+    color: #ffffff;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #6547db;
+}
+
+.new-tab {
+    font-size: 22px;
+    background: #26314b;
+}
+
+.toolbar {
+    height: 56px;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 8px 16px;
+}
+
+.address-box {
+    flex: 1;
+    height: 39px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 12px;
+    background: #202b43;
+    border: 1px solid #34415e;
+    border-radius: 12px;
+}
+
+.address-box input {
+    flex: 1;
+    min-width: 0;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 13px;
+}
+
+.address-box input::placeholder {
+    color: #8995ad;
+}
+
+.address-box button {
+    background: #6547db;
+    padding: 5px 15px;
+    font-size: 12px;
+}
+
+/* Incognito mode */
+
+.incognito-button {
+    background: #373047;
+    color: #e5d5ff;
+    border: 1px solid #755a9b;
+    font-size: 12px;
+    padding: 9px 12px;
+    white-space: nowrap;
+}
+
+.incognito-button:hover {
+    background: #594078;
+}
+
+.private-indicator {
+    color: #d8b4fe;
+    font-size: 15px;
+    padding: 2px;
+}
+
+.tab:has(.private-indicator) {
+    background: #302641;
+    border-bottom: 2px solid #c084fc;
+}

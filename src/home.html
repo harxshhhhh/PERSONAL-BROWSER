@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:;">
+    <title>HRB Browser Home</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <main class="home-container">
+
+        <section class="welcome">
+            <div class="brand-mark">HRB</div>
+            <p class="eyebrow">YOUR PERSONAL SPACE</p>
+            <h1 id="greeting">Welcome back.</h1>
+            <p class="subtitle">A fresh start. A world to explore.</p>
+
+            <div class="clock" id="clock">00:00</div>
+            <div class="date" id="date"></div>
+        </section>
+
+        <section class="search-section">
+            <form id="searchForm">
+                <span class="search-icon">⌕</span>
+                <input
+                    id="searchInput"
+                    type="text"
+                    placeholder="Search the web or enter a website..."
+                    autocomplete="off"
+                >
+                <button type="submit">Search</button>
+            </form>
+            <p class="search-hint">Powered by Google Search</p>
+        </section>
+
+        <section class="shortcuts-section">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">YOUR FAVOURITES</p>
+                    <h2>Quick access</h2>
+                </div>
+            </div>
+
+            <div class="shortcuts">
+                <a class="shortcut" href="https://www.youtube.com">
+                    <span class="shortcut-icon youtube">▶</span>
+                    <span>YouTube</span>
+                </a>
+
+                <a class="shortcut" href="https://github.com">
+                    <span class="shortcut-icon github">⌘</span>
+                    <span>GitHub</span>
+                </a>
+
+                <a class="shortcut" href="https://www.google.com">
+                    <span class="shortcut-icon google">G</span>
+                    <span>Google</span>
+                </a>
+
+                <a class="shortcut" href="https://mail.google.com">
+                    <span class="shortcut-icon gmail">✉</span>
+                    <span>Gmail</span>
+                </a>
+
+                <a class="shortcut" href="https://www.linkedin.com">
+                    <span class="shortcut-icon linkedin">in</span>
+                    <span>LinkedIn</span>
+                </a>
+
+                <a class="shortcut" href="https://chatgpt.com">
+                    <span class="shortcut-icon ai">✧</span>
+                    <span>ChatGPT</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="customize-section">
+            <div>
+                <p class="eyebrow">MAKE IT YOURS</p>
+                <h2>Choose your atmosphere</h2>
+            </div>
+
+            <div class="themes">
+                <button class="theme theme-purple" data-theme="purple" title="Purple"></button>
+                <button class="theme theme-blue" data-theme="blue" title="Blue"></button>
+                <button class="theme theme-green" data-theme="green" title="Green"></button>
+                <button class="theme theme-rose" data-theme="rose" title="Rose"></button>
+                <button class="theme theme-midnight" data-theme="midnight" title="Midnight"></button>
+            </div>
+        </section>
+
+        <footer>
+            <span>HARSH BROWSER</span>
+            <span>Designed for your everyday exploration.</span>
+        </footer>
+
+    </main>
+
+    <script src="home.js"></script>
+</body>
+</html>

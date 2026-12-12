@@ -1,0 +1,316 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --accent: #a78bfa;
+    --accent-soft: rgba(139, 92, 246, 0.18);
+    --surface: rgba(255, 255, 255, 0.055);
+    --border: rgba(255, 255, 255, 0.10);
+    --text: #f8f7ff;
+    --muted: #a4a4c0;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    position: relative;
+    background:
+        radial-gradient(ellipse at 50% 5%, #27204d 0%, transparent 45%),
+        linear-gradient(145deg, #0b1020, #111329 55%, #17112b);
+    color: var(--text);
+    font-family: "Segoe UI", Arial, sans-serif;
+    transition: background 0.5s ease;
+}
+
+body[data-theme="blue"] {
+    background:
+        radial-gradient(ellipse at 50% 5%, #173d68, transparent 50%),
+        linear-gradient(145deg, #071321, #101d36, #10182b);
+    --accent: #60a5fa;
+    --accent-soft: rgba(59, 130, 246, 0.18);
+}
+
+body[data-theme="green"] {
+    background:
+        radial-gradient(ellipse at 50% 5%, #164d3b, transparent 50%),
+        linear-gradient(145deg, #071b17, #102c27, #101b23);
+    --accent: #6ee7b7;
+    --accent-soft: rgba(16, 185, 129, 0.18);
+}
+
+body[data-theme="rose"] {
+    background:
+        radial-gradient(ellipse at 50% 5%, #57243f, transparent 50%),
+        linear-gradient(145deg, #1d1020, #301529, #171329);
+    --accent: #f9a8d4;
+    --accent-soft: rgba(236, 72, 153, 0.18);
+}
+
+body[data-theme="midnight"] {
+    background: linear-gradient(145deg, #080a12, #10121c, #171a27);
+    --accent: #c4b5fd;
+    --accent-soft: rgba(139, 92, 246, 0.15);
+}
+
+.background-glow {
+    position: fixed;
+    width: 360px;
+    height: 360px;
+    border-radius: 50%;
+    filter: blur(110px);
+    pointer-events: none;
+    opacity: 0.15;
+}
+
+.glow-one {
+    top: 10%;
+    left: -180px;
+    background: #8b5cf6;
+}
+
+.glow-two {
+    right: -180px;
+    bottom: 5%;
+    background: #4f46e5;
+}
+
+.home-container {
+    width: min(100% - 48px, 1050px);
+    margin: auto;
+    padding: 60px 0 25px;
+    position: relative;
+    z-index: 1;
+}
+
+.welcome {
+    text-align: center;
+}
+
+.brand-mark {
+    width: 58px;
+    height: 58px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 20px;
+    border-radius: 18px;
+    font-size: 31px;
+    font-weight: 800;
+    background: linear-gradient(135deg, #a78bfa, #5b43d6);
+    box-shadow: 0 12px 40px rgba(139, 92, 246, 0.25);
+}
+
+.eyebrow {
+    color: var(--accent);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.welcome h1 {
+    margin-top: 13px;
+    font-size: clamp(28px, 5vw, 44px);
+    letter-spacing: -1.5px;
+    font-weight: 650;
+}
+
+.subtitle {
+    color: var(--muted);
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.clock {
+    margin-top: 20px;
+    font-size: clamp(38px, 7vw, 58px);
+    font-weight: 300;
+    letter-spacing: 4px;
+    font-variant-numeric: tabular-nums;
+}
+
+.date {
+    margin-top: 4px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.search-section {
+    width: min(100%, 690px);
+    margin: 38px auto 0;
+}
+
+#searchForm {
+    height: 62px;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 7px 9px 7px 19px;
+    background: rgba(255, 255, 255, 0.085);
+    border: 1px solid var(--border);
+    border-radius: 17px;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.16);
+}
+
+.search-icon {
+    font-size: 27px;
+    color: var(--accent);
+}
+
+#searchInput {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: white;
+    font-size: 14px;
+}
+
+#searchInput::placeholder {
+    color: #9291aa;
+}
+
+#searchForm button {
+    border: none;
+    border-radius: 11px;
+    padding: 12px 20px;
+    background: var(--accent);
+    color: #171329;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.search-hint {
+    margin-top: 11px;
+    text-align: center;
+    color: #85839d;
+    font-size: 10px;
+}
+
+.shortcuts-section {
+    margin-top: 45px;
+}
+
+.section-heading h2,
+.customize-section h2 {
+    margin-top: 8px;
+    font-size: 19px;
+    font-weight: 600;
+}
+
+.shortcuts {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 13px;
+    margin-top: 18px;
+}
+
+.shortcut {
+    min-height: 108px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 11px;
+    text-decoration: none;
+    color: var(--text);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    font-size: 12px;
+    transition: 0.25s;
+}
+
+.shortcut:hover {
+    transform: translateY(-5px);
+    background: var(--accent-soft);
+    border-color: var(--accent);
+}
+
+.shortcut-icon {
+    width: 39px;
+    height: 39px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    font-size: 20px;
+    font-weight: bold;
+    background: rgba(255, 255, 255, 0.09);
+}
+
+.youtube { color: #ff6868; }
+.github { color: #ffffff; }
+.google { color: #79aaff; }
+.gmail { color: #ff8989; }
+.linkedin { color: #68b6ff; }
+.ai { color: var(--accent); font-size: 27px; }
+
+.customize-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 42px;
+    padding: 20px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+}
+
+.customize-section h2 {
+    font-size: 15px;
+}
+
+.themes {
+    display: flex;
+    gap: 11px;
+}
+
+.theme {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    cursor: pointer;
+}
+
+.theme:hover {
+    transform: scale(1.2);
+}
+
+.theme-purple { background: #8b5cf6; }
+.theme-blue { background: #3b82f6; }
+.theme-green { background: #10b981; }
+.theme-rose { background: #ec4899; }
+.theme-midnight { background: #353b50; }
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 32px;
+    color: #77758f;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 650px) {
+    .home-container {
+        padding-top: 35px;
+    }
+
+    .shortcuts {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .customize-section {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    footer {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+}

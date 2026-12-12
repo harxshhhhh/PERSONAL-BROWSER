@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:;">
+    <title>Harsh Browser</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="browser-header">
+        <div class="topbar">
+            <div class="brand">
+                <span class="logo">H</span>
+                <span>Harsh Browser</span>
+            </div>
+
+            <div class="tab-strip" id="tabs"></div>
+
+            <button class="new-tab" id="newTab" title="New tab">+</button>
+            <button class="incognito-button" id="incognitoTab"
+                    title="Open private browsing">◉ Incognito</button>
+        </div>
+
+        <div class="toolbar">
+            <button id="back" title="Back">←</button>
+            <button id="forward" title="Forward">→</button>
+            <button id="reload" title="Reload">⟳</button>
+            <button id="home" title="Home">⌂</button>
+
+            <div class="address-box">
+                <span>🔒</span>
+                <input id="address"
+                    placeholder="Search Google or enter a website">
+                <button id="go">Go</button>
+            </div>
+
+            <button id="menu" title="Browser menu">⋮</button>
+        </div>
+    </header>
+
+    <script src="renderer.js"></script>
+</body>
+</html>

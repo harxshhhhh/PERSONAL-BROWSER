@@ -1,0 +1,131 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #0b1020;
+    color: #fff;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.library {
+    padding: 28px;
+}
+
+.library-header h1 {
+    font-size: 25px;
+    color: #c4b5fd;
+}
+
+.library-header p {
+    margin-top: 7px;
+    color: #9ca9c2;
+    font-size: 13px;
+}
+
+.library-tabs {
+    display: flex;
+    gap: 10px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+button {
+    border: 1px solid #3b4563;
+    background: #202b43;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 9px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #6547db;
+}
+
+#clearHistory {
+    margin-left: auto;
+    background: #392535;
+    border-color: #75445d;
+}
+
+h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.items {
+    display: grid;
+    gap: 10px;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    border: 1px solid #293650;
+    background: #151f33;
+    border-radius: 11px;
+}
+
+.item-info {
+    flex: 1;
+    min-width: 0;
+    cursor: pointer;
+}
+
+.item-title {
+    font-size: 14px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.item-url {
+    color: #9aa8c2;
+    font-size: 12px;
+    margin-top: 5px;
+    overflow-wrap: anywhere;
+}
+
+.item-date {
+    color: #7988a5;
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+.remove {
+    background: #44283a;
+    border-color: #75445d;
+}
+
+.empty-message {
+    color: #8c9ab5;
+    padding: 25px 0;
+    text-align: center;
+}
+
+.item-info {
+    display: block;
+}
+
+.download-progress {
+    display: block;
+    width: 100%;
+    height: 8px;
+    margin-top: 10px;
+    accent-color: #8b5cf6;
+}
+
+.download-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.download-actions button {
+    font-size: 12px;
+    white-space: nowrap;
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'self'; script-src 'self'; style-src 'self';">
+    <title>Harsh Browser Library</title>
+    <link rel="stylesheet" href="library.css">
+</head>
+<body>
+    <main class="library">
+        <header class="library-header">
+            <div>
+                <h1>Harsh Browser</h1>
+                <p>Your bookmarks, browsing activity and downloads</p>
+            </div>
+        </header>
+
+        <nav class="library-tabs">
+            <button id="showBookmarks">★ Bookmarks</button>
+            <button id="showHistory">◷ History</button>
+            <button id="showDownloads">⬇ Downloads</button>
+            <button id="clearHistory">Clear history</button>
+        </nav>
+
+        <section>
+            <h2 id="sectionTitle">Bookmarks</h2>
+            <div id="items" class="items"></div>
+            <p id="emptyMessage" class="empty-message">Nothing here yet.</p>
+        </section>
+    </main>
+
+    <script src="library.js"></script>
+</body>
+</html>
